@@ -1,0 +1,34 @@
+# ══════════════════════════════════════════════════════════
+# ROBINHOOD CHAIN TESTNET QA TOOL — config.yaml
+# Chain ID: 46630 | RPC: https://robinhood.com
+# ══════════════════════════════════════════════════════════
+
+logging:
+  log_file: "logs/rh_bot.log"
+  level: "INFO"               # DEBUG / INFO / WARNING / ERROR
+
+# ── Faucet & Gas Threshold ──────────────────────────────
+faucet:
+  min_balance_eth: 0.002      # Low ETH gas balance warning threshold
+
+# ── Contract Deployment Probabilities ───────────────────
+# Applied during the initial test cycle
+deploy:
+  hello_prob: 0.85            # HelloRobinhood deployment probability
+  erc20_prob: 0.80            # Custom ERC20 token deployment probability
+  nft_prob:   0.70            # Custom ERC721 (NFT) deployment probability
+
+# ── Synthetic Stock Tokens (TSLA/AMZN/PLTR/NFLX/AMD) ────
+stock_tokens:
+  approve_min: 0.05           # Min approval amount (in token units)
+  approve_max: 1.0            # Max approval amount (in token units)
+
+# ── Execution Intervals ─────────────────────────────────
+timing:
+  # Staggered start delay per worker (in minutes) to avoid RPC rate limits
+  wallet_start_delay_min: 0
+  wallet_start_delay_max: 150
+
+  # Cooldown between full test cycles per worker (in minutes)
+  cycle_delay_min: 1100        # ~18 hours
+  cycle_delay_max: 1400        # ~23 hours
