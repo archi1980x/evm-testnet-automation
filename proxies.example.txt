@@ -1,0 +1,8 @@
+# Proxies - one per line
+# Format: login:password@host:port
+# Lines starting with # are ignored
+# Assigned by index: wallet 1 -> proxy 1, wallet 2 -> proxy 2 (loops if fewer proxies)
+
+login:pass@1.2.3.4:8080
+login:pass@5.6.7.8:8080
+login:pass@9.10.11.12:8080

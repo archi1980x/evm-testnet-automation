@@ -1,0 +1,8 @@
+# Target addresses for transfer/approval simulations - one per line
+# External test addresses (avoid self-transfers)
+# Recommended: 50-200 sample addresses from the testnet explorer
+# Lines starting with # are ignored
+
+0x0000000000000000000000000000000000000001
+0x0000000000000000000000000000000000000002
+0x0000000000000000000000000000000000000003

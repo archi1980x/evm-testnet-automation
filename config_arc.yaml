@@ -1,0 +1,27 @@
+# ARC TESTNET QA TOOL v1.0 - config.yaml
+# Chain ID: 5042002 | RPC: https://arc.network
+# Gas token: USDC (faucet: https://circle.com)
+
+logging:
+  log_file: "logs/arc_bot.log"
+  level: "INFO"                  # DEBUG / INFO / WARNING / ERROR
+
+# — Balance threshold
+min_balance_usdc: 0.05           # Low balance warning threshold (in USDC)
+
+# — Contract deployment probabilities
+deploy:
+  hello_prob: 0.90               # HelloArc deployment probability
+  erc20_prob: 0.85               # ERC20 token deployment probability
+  nft_prob: 0.75                 # NFT contract deployment probability
+  vault_prob: 0.80               # ArcVault mini-dApp deployment probability
+
+# — Execution intervals
+timing:
+  # Staggered start delay per worker (in minutes) to avoid RPC rate limits
+  wallet_start_delay_min: 0
+  wallet_start_delay_max: 120
+
+  # Cooldown between test cycles per worker (in minutes)
+  cycle_delay_min: 1080          # 18 hours
+  cycle_delay_max: 1440          # 24 hours
